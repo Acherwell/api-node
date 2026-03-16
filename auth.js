@@ -1,6 +1,7 @@
 const jwt = require('jsonwebtoken')
 
-const SECRET = 'mon_secret_tres_long_a_changer_en_prod'
+require('dotenv').config()
+const SECRET = process.env.JWT_SECRET
 
 // Utilisateurs hardcodés pour l'instant
 const utilisateurs = [
